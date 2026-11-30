@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Artistry Time Studios</title>
+  <meta name="description" content="Privacy Policy for Artistry Time Studios Wear OS watch faces and companion apps published on Google Play." />
+  <meta name="theme-color" content="#06090F" />
+  <link rel="canonical" href="https://artistrytimestudios.com/privacy.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="bokeh-orb orb-gold-1"></div>
+    <div class="bokeh-orb orb-emerald-1"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Back to Artistry Time Studios">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="pixel-dot gold"></span>
+          <span class="pixel-dot emerald"></span>
+        </span>
+        <span class="brand-wordmark">ARTISTRY TIME STUDIOS</span>
+      </a>
+      <a href="index.html" class="btn btn-glass btn-sm">← Back to Home</a>
+    </div>
+  </header>
+
+  <main class="legal-page section">
+    <div class="container legal-container">
+      <article class="legal-card glass-card">
+        <span class="section-kicker">GOOGLE PLAY COMPLIANCE</span>
+        <h1 class="legal-title">PRIVACY POLICY</h1>
+        <p class="legal-meta mono">Effective Date: November 2026 &nbsp;•&nbsp; Artistry Time Studios</p>
+
+        <p>
+          Artistry Time Studios ("we", "our", or "us") develops and publishes watch faces for Wear OS smartwatches on Google Play. We respect your privacy and build our watch faces to operate locally on your device without collecting personal data.
+        </p>
+
+        <h2>1. No Personal Data Collection</h2>
+        <p>
+          Our Wear OS watch faces (including <strong>8Bit Fitness Duck Watch Face</strong> and future Watch Face Format releases) and their optional phone installation companion apps <strong>do not collect, store, transmit, or sell</strong> any personally identifiable information (PII), location data, contacts, financial data, or device identifiers.
+        </p>
+
+        <h2>2. On-Device Sensor, Step &amp; Complication Data</h2>
+        <p>
+          Our watch faces are built using Google's native <strong>Watch Face Format (WFF)</strong>. Any step counts, daily step goals, battery percentages, dates, weather details, or calendar complications displayed on the watch face are provided directly by the Wear OS operating system and the third-party complication providers you choose on your device.
+        </p>
+        <ul>
+          <li>All step-reactive animations and complication readouts are processed strictly <strong>on your smartwatch</strong>.</li>
+          <li>This data never leaves your device through our software and is never sent to any external server controlled by Artistry Time Studios.</li>
+        </ul>
+
+        <h2>3. No Third-Party Analytics, Ads, or Tracking</h2>
+        <p>
+          Our watch faces contain <strong>no advertisements</strong>, no behavioral tracking SDKs, and no third-party analytics libraries. Google Play Store may independently collect aggregated crash diagnostics or purchase/download metrics subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+        </p>
+
+        <h2>4. Support Communications</h2>
+        <p>
+          If you voluntarily contact us by email for customer support, we use your email address and the details you provide solely to troubleshoot and respond to your inquiry. We do not share your email address with third parties or add you to marketing mailing lists.
+        </p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>
+          Because our watch faces do not collect personal information from any user, we do not knowingly collect personal data from children under 13 (or the applicable age of digital consent in your jurisdiction).
+        </p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy if we introduce new features or apps with different data practices. Any updates will be posted on this page with a revised effective date.
+        </p>
+
+        <h2>7. Contact</h2>
+        <p>
+          If you have any questions about this Privacy Policy or any Artistry Time Studios watch face, please reach out via the <a href="index.html#support">Support section</a> or email us at <a href="#" id="privacy-contact-email" class="mono">support@artistrytimestudios.com</a>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Artistry Time Studios. All rights reserved.</p>
+      <a href="index.html">Return to artistrytimestudios.com</a>
+    </div>
+  </footer>
+
+  <script src="js/watchfaces-data.js"></script>
+  <script>
+    (function () {
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      const emailEl = document.getElementById('privacy-contact-email');
+      if (emailEl && window.STUDIO_CONFIG && window.STUDIO_CONFIG.supportEmail) {
+        emailEl.textContent = window.STUDIO_CONFIG.supportEmail;
+        emailEl.href = 'mailto:' + window.STUDIO_CONFIG.supportEmail;
+      }
+    })();
+  </script>
+</body>
+</html>
